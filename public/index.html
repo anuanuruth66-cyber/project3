@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>this is version 2</title>
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#0f172a,#1e293b);
+  color:white;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.container{
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(12px);
+  padding:50px;
+  border-radius:20px;
+  text-align:center;
+  width:90%;
+  max-width:600px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+h1{
+  font-size:42px;
+  margin-bottom:15px;
+}
+
+h1 span{
+  color:#22c55e;
+}
+
+p{
+  font-size:18px;
+  color:#cbd5e1;
+  margin-bottom:30px;
+}
+
+.btn{
+  display:inline-block;
+  padding:14px 30px;
+  background:#22c55e;
+  color:white;
+  text-decoration:none;
+  border-radius:30px;
+  font-weight:bold;
+  transition:0.3s ease;
+}
+
+.btn:hover{
+  background:#16a34a;
+  transform:translateY(-3px);
+}
+
+.footer{
+  margin-top:30px;
+  font-size:14px;
+  color:#94a3b8;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Welcome to <span>Node.js</span></h1>
+  <p>Fast, scalable and modern backend application powered by Node.js.</p>
+  <a href="#" class="btn">Get Started</a>
+  <div class="footer">© 2026 Node Application</div>
+</div>
+
+</body>
+</html>
